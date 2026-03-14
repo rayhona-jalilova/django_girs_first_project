@@ -1,0 +1,1 @@
+# django_girs_first_project
